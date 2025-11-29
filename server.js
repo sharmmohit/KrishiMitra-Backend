@@ -4,6 +4,7 @@ const cors = require('cors');
 const connectDB = require('./config/db');
 const { errorHandler } = require('./middleware/errorMiddleware');
 const farmerRoutes = require('./routes/farmerRoutes');
+const cropRoutes = require('./routes/cropRoutes');
 
 dotenv.config();
 connectDB();
@@ -26,6 +27,7 @@ app.get('/', (req, res) => {
 });
 
 app.use('/api', farmerRoutes);
+app.use('/api/crops', cropRoutes);
 
 app.use(errorHandler);
 
