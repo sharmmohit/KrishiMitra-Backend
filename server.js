@@ -14,7 +14,7 @@ const PORT = process.env.PORT || 8080;
 
 app.use(
   cors({
-    origin: ['http://localhost:3000', 'http://localhost:5173'],
+    origin: ['http://localhost:3000', 'http://localhost:5173','https://krishi-mitra-frontend-45em.vercel.app'],
     credentials: true,
   })
 );
